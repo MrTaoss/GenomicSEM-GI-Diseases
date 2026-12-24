@@ -1,6 +1,5 @@
 # Genomic SEM analysis of common chronic gastrointestinal diseases
-# Associated manuscript: Resolving the latent genetic architecture and spatial
-# enrichment patterns of common gastrointestinal diseases
+# Core Genomic SEM analyses of shared genetic susceptibility across common chronic gastrointestinal diseases.
 #
 # R 4.5.2 | GenomicSEM 0.0.5 | lavaan 0.6-21
 # Inputs: GRCh37 harmonized GWAS files, munged HapMap3 summary statistics,

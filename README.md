@@ -1,6 +1,6 @@
 # Genomic SEM analysis of chronic gastrointestinal diseases
 
-Code accompanying the manuscript *Resolving the latent genetic architecture and spatial enrichment patterns of common gastrointestinal diseases*.
+Core analysis scripts for a genomic structural equation modeling study of common chronic gastrointestinal diseases.
 
 ## Scripts
 

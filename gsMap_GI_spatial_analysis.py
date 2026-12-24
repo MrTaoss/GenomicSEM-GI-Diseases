@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Core spatial genetic enrichment workflow for gastrointestinal Genomic SEM factors.
 
-Companion to: Resolving the latent genetic architecture and spatial enrichment
-patterns of common gastrointestinal diseases.
+Spatial genetic enrichment analysis of latent genetic factors underlying common chronic gastrointestinal diseases.
 
 Spatial transcriptomics: Harnik et al., Nature (2024), eight adult proximal
 small-intestine Visium sections (P1, P5, P8, P9, P10, P11, P12, P13).
